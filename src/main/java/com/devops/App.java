@@ -1,0 +1,9 @@
+package com.devops;
+
+public class App {
+
+    public static void main(String[] args) {
+        System.out.println("Hello! My first Maven application.");
+        System.out.println("Learning DevOps CI/CD with Jenkins!");
+    }
+}
