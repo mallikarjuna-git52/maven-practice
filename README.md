@@ -98,6 +98,11 @@ target/*.jar
 - Configured Pipeline from SCM to retrieve the Jenkinsfile from GitHub.
 - Successfully executed the Declarative Pipeline.
 - Learned Jenkins Controller, Agent and Executor concepts.
+Jenkins Pipeline Post Actions
+- Learned Declarative Pipeline post block.
+- Implemented always, success, failure and cleanup conditions.
+- Executed the Jenkins Pipeline and verified successful post-action execution through Console Output.
+- Verified GitHub SCM synchronization after updating the Jenkinsfile.
 
 **Pipeline stages:**
 
