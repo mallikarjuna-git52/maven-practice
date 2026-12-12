@@ -26,4 +26,18 @@ pipeline {
             }
         }
     }
+    post {
+        always {
+            echo 'Pipeline execution completed.'
+        }
+        success {
+            echo 'Build successful!'
+        }
+        failure {
+            echo 'Build failed!'
+        }
+        cleanup {
+            echo 'Cleaning up after pipeline execution.'
+        }
+    }
 }
